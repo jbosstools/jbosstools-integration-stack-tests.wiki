@@ -10,7 +10,7 @@
 ## Environment preparation
 
 ### Step 0 - configure Maven repositories
-To proper work of Maven, we need to set [settings.xml](https://raw.githubusercontent.com/tsedmik/jbosstools-integration-stack-tests/Fuse_readme/tests/org.jboss.tools.fuse.ui.bot.test/resources/doc/settings.xml) in ~/.m2 folder (just copy the file into the location).
+To proper work of Maven, we need to set [settings.xml](res/settings.xml) in ~/.m2 folder (just copy the file into the location).
 
 ### Step 1 - obtain all required Git repositories
 We need these repositories:
@@ -71,8 +71,12 @@ mvn clean install -Pqa
 7. Select *org.jboss.tools.fuse.ui.bot.test*
 8. Click on Finish button
 
+[[img/import.png]]
+
 ### Step 2 - setup run/debug configuration
 In folder *launchers* is prepared default run configuration for JBoss Fuse Tooling. We can run it via *Run --> Run/Debug Configurations --> RedDeer Test --> Fuse Tooling*. This launcher runs smoke tests suite. We can simply change test suite/class via Test class.
+
+[[img/run1.png]]
 
 If we want to create our own launcher, here is the recipe:
 * Select *Run --> Run/Debug Configurations...*
@@ -92,6 +96,11 @@ If we want to create our own launcher, here is the recipe:
 * *-Dec2.pass=...* - Secret Access Key for Amazon EC2
 * *-Dec2.email=...* - User e-mail address for Amazon EC2
 * **-Dmaven.test.failure.ignore=true** - if test fails, this ensure execution of amazon-terminator (terminate all JBoss Fuse Fabric instances on Amazon EC2 Cloud)
+
+[[img/run2.png]]
+[[img/run3.png]]
+[[img/run4.png]]
+[[img/run5.png]]
 
 ### Step 3 - run tests for JBoss Fuse Tooling
 * Simply run configuration created in Step 2
