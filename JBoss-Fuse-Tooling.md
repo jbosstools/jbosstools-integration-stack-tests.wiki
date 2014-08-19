@@ -91,12 +91,6 @@ If we want to create our own launcher, here is the recipe:
 * on tab *Environment*:
   1. *set variable DISPLAY=:2* - it allows us to see test run on different display (see step 2 of section Environment Preparation).
 
-**Note:** If we run *FabricInCloudTest*, we need to set following VM arguments (in step 6 above):
-* *-Dec2.id=...* - Access key ID for Amazon EC2
-* *-Dec2.pass=...* - Secret Access Key for Amazon EC2
-* *-Dec2.email=...* - User e-mail address for Amazon EC2
-* **-Dmaven.test.failure.ignore=true** - if test fails, this ensure execution of amazon-terminator (terminate all JBoss Fuse Fabric instances on Amazon EC2 Cloud)
-
 [[img/run2.png]]
 [[img/run3.png]]
 [[img/run4.png]]
@@ -118,15 +112,3 @@ If we execute these commands, test will be run. Please, note the following point
 * *-Dreddeer.config=...* - this parameter **must be set** and should contains a path to the **server-setting.xml** file, that is created in Step 3 of section *Environment Preparation*.
 * *-Dtest=...* - if we want to run a specific test case or suite, use this parameter (e.g. *-Dtest=ServerTest* runs *ServerTest.java* only).
 * *-DdebugPort=8123* - if we want to debug tests (ran with Maven) in JBoss Developer Studio or Eclipse use this parameter. 
-
-**Note:** If we run *FabricInCloudTest*, we need to set following VM arguments (in step 6 above):
-* *-Dec2.id=...* - Access key ID for Amazon EC2
-* *-Dec2.pass=...* - Secret Access Key for Amazon EC2
-* *-Dec2.email=...* - User e-mail address for Amazon EC2
-* **-Dmaven.test.failure.ignore=true** - if test fails, this ensure execution of amazon-terminator (terminate all JBoss Fuse Fabric instances on Amazon EC2 Cloud)
-
-So we run this test with these commands:
-```
-cd jbosstools-integration-stack-tests
-DISPLAY=:2 mvn clean verify -pl tests/org.jboss.tools.fuse.ui.bot.test -am -Dreddeer.config=*path_to_the_server-setting.xml_file* -Dtest=FabricInCloudTest -Dec2.id=*ID_for_Amazon_EC2* -Dec2.pass=*Password_for_Amazon_EC2* -Dec2.email=*user_email_for_Amazon_EC2* -Dmaven.test.failure.ignore=true
-```
