@@ -109,3 +109,4 @@ If we execute these commands, test will be run. Please, note the following point
 * *-pl tests/org.jboss.tools.fuse.ui.bot.test -am* - specify a project (containing tests for JBoss Fuse Tooling) to build. It also build all dependent project - in this case tests/org.jboss.tools.fuse.reddeer which contains some sort of framework manipulates with JBoss Fuse Tooling.
 * *-Dtest=...* - if we want to run a specific test case or suite, use this parameter (e.g. *-Dtest=ServerTest* runs *ServerTest.java* only).
 * *-DdebugPort=8123* - if we want to debug tests (ran with Maven) in JBoss Developer Studio or Eclipse use this parameter. 
+* *-Dtest.installPath=...* - we use it, if we want to run tests against existing JBDS + JBDSIS installation (e.g. `-Dtest.installPath=~/jbds-installer/jbds-8.0.2.GA_jbdsis-8.0.0.GA/target/jbdevstudio/studio`)
