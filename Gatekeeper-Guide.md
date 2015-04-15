@@ -1,0 +1,1 @@
+See [GitHub Gatekeeper Guide](https://docs.google.com/a/redhat.com/document/d/1_bM6Lh2HQ_ijgQ9P4dy7cDS3cBAOdSlNwkQD7cfcQQo/edit?usp=sharing)
