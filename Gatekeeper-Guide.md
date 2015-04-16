@@ -18,11 +18,11 @@
 
   `git fetch ${developer’s remote}`
 
-  **Note:** before you can do it, _${developer’s remote}_ must be added. For example:
+  **Important:** before you can do it, _${developer’s remote}_ must be added. For example:
   * `git remote add tsedmik git@github.com:tsedmik/jbosstools-integration-stack-tests.git`
   * `git fetch tsedmik`
 
-  **Note: to list all remotes use `git remote -v`
+  **Note:** to list all remotes use `git remote -v`
 
   `git checkout ${developer’s remote}/JBTISTEST-${request number}`
 
