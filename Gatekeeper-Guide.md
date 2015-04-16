@@ -7,7 +7,7 @@
   * the job is run after a pull request is created
   * the job runs smoke tests of all modules
   * **the pull request can be merged only if relevant build was successful**
-  * the job can be rerun on a pull request (in case of the request was changed), just comment the request on GitHub with text: **_retest this please_**
+  * the job can be rerun on a pull request (in case of the request was changed), just comment the request on GitHub with text: **_retest this please_** or **_test this_**
 
 4. open terminal and navigate to your local _jbosstools-integration-stack-tests_ repository
 5. execute following commands:
