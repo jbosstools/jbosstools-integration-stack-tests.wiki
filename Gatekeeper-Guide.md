@@ -41,7 +41,7 @@
 
   `git merge tmp`
 
-  *Important: * using `gitk` ensure that the history of commits is linear
+  **Important:** using `gitk` ensure that the history of commits is linear
 
   `git push origin master`
 
