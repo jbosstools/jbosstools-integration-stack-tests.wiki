@@ -1,6 +1,6 @@
 1. check [Pull Requests](https://github.com/jbosstools/jbosstools-integration-stack-tests/pulls) page on GitHub for open requests
 
-  **Important:** pull requests with **dev_** prefix are not ready to merge - developers still work on them. A developer remove the mentioned prefix, when a pull request is ready to merge.
+  **Important:** pull requests with **dev_** prefix are not ready to merge - developers still work on them. A developer remove the mentioned prefix, when a pull request is ready to merge. Check comments whether no other gatekeeper is working on the pull request.
 
 2. pick a request you want to merge and add a comment like **_looking_**
 3. check [jbtis.verification.test](http://machydra.brq.redhat.com:8080/view/JBTIS%204.2.x%20Bot%20Tests/job/jbtis.verification.test/) job
