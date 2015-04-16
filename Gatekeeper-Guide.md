@@ -12,7 +12,7 @@
 4. open terminal and navigate to your local _jbosstools-integration-stack-tests_ repository
 4. ensure you have ${developer’s remote} if not add it as follows
 
-    git remote add ${developer’s name} https://github.com/${developer’s name}/jbosstools-integration-stack-tests.git
+    `git remote add ${developer’s name} https://github.com/${developer’s name}/jbosstools-integration-stack-tests.git`
 
 5. execute following commands:
 
