@@ -12,6 +12,6 @@ The update site for SAP tooling is discovered from http://download.jboss.org/jbo
 1. Open jbdevstudio.ini (or eclipse.ini)
 2. Add system properties 
 ```
--Djboss.discovery.site.integration-stack-sap.url=http://download.jboss.org/jbosstools/updates/integration/mars/integration-stack/fuse-tooling/
+-Djboss.discovery.site.integration-stack-sap.url=http://download.jboss.org/jbosstools/updates/development/luna/integration-stack/jboss-fuse-sap-tool-suite/
 -Djboss.discovery.site.integration-stack-sap.feature=org.fusesource.ide.sap.feature.feature.group
 ```
