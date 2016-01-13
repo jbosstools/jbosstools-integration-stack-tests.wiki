@@ -3,7 +3,7 @@
   **Important:** Pull requests with **dev_** prefix are not ready to merge - developers still work on them. A developer remove the mentioned prefix, when a pull request is ready to merge. Check comments whether no other gatekeeper is working on the pull request.
 
 2. Pick a request you want to merge and add a comment like **_looking_**
-3. Check [jbtis.verification.test](http://machydra.brq.redhat.com:8080/view/JBTIS%204.2.x%20Bot%20Tests/job/jbtis.verification.test/) job
+3. Check appropriate verification job (e.g. _jbtis43x.verification.test_)
   * the job is run after a pull request is created
   * the job runs smoke tests of all modules
   * **the pull request can be merged only if relevant build was successful**
